@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "tomb-raider-iii-adventures-of-lara-croft-psx",
+  "name": "Tomb Raider III - Adventures of Lara Croft",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "tomb-raider-iii-adventures-of-lara-croft-recomp",
+  "rom_identity": {
+    "crc32": [
+      "ed5f793d"
+    ],
+    "md5": [
+      "1cc915bfd7a2db4e3a32fd811cfbc14a"
+    ],
+    "sha1": [
+      "fb3a481625a7b56def3235852949e984dfc2bbc7"
+    ],
+    "disc_serials": [
+      "SLUS-00691"
+    ],
+    "sizes": [
+      747357408
+    ],
+    "filenames": [
+      "Tomb Raider III - Adventures of Lara Croft (USA) (Rev 2).cue",
+      "Tomb Raider III - Adventures of Lara Croft (USA) (Rev 2).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "disc_fps": [
+      "bf3514e580f6e7664d156e4a689377aee7bfb197c0bde63ed8fffa4efdad1463"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/tomb-raider-iii-adventures-of-lara-croft-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "tomb-raider-iii-adventures-of-lara-croft-*-windows-x64.zip",
+      "linux-x64": "tomb-raider-iii-adventures-of-lara-croft-*-linux-x64.zip",
+      "macos-arm64": "tomb-raider-iii-adventures-of-lara-croft-*-macos-arm64.zip",
+      "macos-x64": "tomb-raider-iii-adventures-of-lara-croft-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "tomb_raider_iii_adventures_of_lara_croft.exe",
+    "linux": "tomb_raider_iii_adventures_of_lara_croft",
+    "macos": "tomb_raider_iii_adventures_of_lara_croft"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/tomb-raider-iii-adventures-of-lara-croft-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
